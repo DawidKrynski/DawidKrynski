@@ -12,7 +12,9 @@
 
 ## about me
 
-I'm **Dawid**, a backend developer from **Kraków** and a master's student at **Jagiellonian University**.
+I’m **Dawid Kryński**, creator of [Niutics](https://niutics.pl/). I build mobile and web apps including NiuGym, MathSpire and Paragony.
+
+I'm a backend developer from **Kraków** and a master's student at **Jagiellonian University**.
 Day to day I write **PHP/Symfony** and **Python**. After hours I run a small **homelab** and build tools
 for whatever it needs next: photos, music, downloads, smart home.
 
